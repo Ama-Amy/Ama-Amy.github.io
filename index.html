@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chiamaka Vanessa Ijezie | Data Analyst</title>
+<meta name="description" content="Portfolio of Chiamaka Vanessa Ijezie, a data analyst who builds end-to-end projects with SQL, Python, Excel and Power BI.">
+<style>
+:root{
+  --green:#0d3626; --green-2:#164a37; --mint:#cfe6d9; --gold:#e2b94a;
+  --ink:#14231c; --muted:#4d5f55; --paper:#f6f8f5; --rule:#d5ddd7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header{background:var(--green);color:#f2f7f3;padding:3.5rem 0 0}
+h1{font:700 clamp(2.4rem,6vw,4rem)/1.05 Georgia,"Times New Roman",serif;margin:0 0 .6rem;letter-spacing:-.01em}
+.role{margin:0 0 1.4rem;font-size:1.15rem;color:var(--mint)}
+.lede{max-width:40rem;margin:0 0 2rem;font-size:1.1rem}
+.chart{display:block;width:100%;height:auto;margin-top:.5rem}
+.chart-note{margin:0;padding:.6rem 0 1.6rem;font-size:.9rem;color:var(--mint)}
+.chart-note b{color:var(--gold);font-weight:600}
+h2{font:700 1.9rem/1.2 Georgia,"Times New Roman",serif;margin:3.5rem 0 1.2rem}
+.project{display:grid;grid-template-columns:1fr 1.5fr;gap:1rem 2.5rem;padding:1.6rem 0;border-top:1px solid var(--rule)}
+.project:last-of-type{border-bottom:1px solid var(--rule)}
+.project h3{margin:0 0 .4rem;font:700 1.25rem/1.3 Georgia,"Times New Roman",serif}
+.tools{margin:0;color:var(--muted);font-size:.95rem}
+.project p{margin:0 0 .8rem;max-width:36rem}
+.project a{font-weight:600;color:var(--green-2);text-underline-offset:3px}
+.flagship h3::after{content:"Newest";margin-left:.7rem;padding:.1rem .5rem;border-radius:3px;background:var(--gold);color:var(--green);font:600 .75rem/1.6 "Segoe UI",system-ui,sans-serif;vertical-align:middle}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.2rem 2rem;margin:0}
+.skills dt{font-weight:700;margin-bottom:.15rem}
+.skills dd{margin:0;color:var(--muted)}
+.contact ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.8rem 2rem}
+.contact a{font-weight:600}
+footer{margin-top:4rem;padding:1.5rem 0 2.5rem;border-top:1px solid var(--rule);color:var(--muted);font-size:.9rem}
+@media (max-width:42rem){.project{grid-template-columns:1fr;gap:.4rem}body{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Chiamaka Vanessa Ijezie</h1>
+    <p class="role">Data analyst</p>
+    <p class="lede">I build projects from raw files to a decision: load and check the data in SQL, analyse it in Python, reconcile the totals in Excel, report in Power BI and write the answer for the person who has to act on it.</p>
+    <svg class="chart" viewBox="0 0 600 160" role="img" aria-label="Line chart of monthly hospital encounters from 2011 to 2022, with a sharp spike in early 2014 and a smaller rise in spring 2021">
+      <line x1="0" y1="150" x2="600" y2="150" stroke="#2d5a47" stroke-width="1"/>
+      <polygon points="0,150 0,140 54,138 107,128 161,123 166,12 170,103 175,124 215,124 322,125 430,126 537,125 546,97 551,101 555,122 582,124 595,124 595,150" fill="#164a37"/>
+      <polyline points="0,140 54,138 107,128 161,123 166,12 170,103 175,124 215,124 322,125 430,126 537,125 546,97 551,101 555,122 582,124 595,124" fill="none" stroke="#e2b94a" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+    <p class="chart-note">Monthly encounters, 2011 to 2022, from my hospital project. <b>February 2014</b> alone had 1,179, about five times a typical month.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Projects</h2>
+
+  <article class="project flagship">
+    <div>
+      <h3>Hospital Operations &amp; Healthcare Performance</h3>
+      <p class="tools">MySQL, Python, Excel, Power BI</p>
+    </div>
+    <div>
+      <p>27,891 encounters, seven management questions and three recommendations tied to numbers. Finds that the top 10% of encounters carry 66.6% of cost, and a six-month outlook that its own back-test shows is a floor.</p>
+      <a href="https://github.com/Ama-Amy/Hospital-operations-and-healthcare-performance">View the project on GitHub</a>
+    </div>
+  </article>
+
+  <article class="project">
+    <div>
+      <h3>Sales Data Pipeline and Demand Forecast</h3>
+      <p class="tools">Python, MySQL, Excel, Power BI</p>
+    </div>
+    <div>
+      <p>Cleans, checks and loads three branch sales files (Lagos, Abuja, Ibadan), forecasts July to September 2026 demand and turns it into an Excel reorder model.</p>
+      <a href="https://github.com/Ama-Amy/sales-pipeline-demand-forecast">View the project on GitHub</a>
+    </div>
+  </article>
+
+  <article class="project">
+    <div>
+      <h3>Customer &amp; Revenue Intelligence</h3>
+      <p class="tools">SQL, Python, Excel, Power BI</p>
+    </div>
+    <div>
+      <p>RFM scoring and customer segments for a film rental business, including how much revenue comes from the top 20% of customers.</p>
+      <a href="https://github.com/Ama-Amy/customer-and-revenue-intelligence">View the project on GitHub</a>
+    </div>
+  </article>
+
+  <h2>Skills</h2>
+  <dl class="skills">
+    <div><dt>Querying</dt><dd>SQL, MySQL, views and data-quality checks</dd></div>
+    <div><dt>Analysis</dt><dd>Python, pandas, numpy, matplotlib, forecasting</dd></div>
+    <div><dt>Reporting</dt><dd>Power BI, DAX measures, Excel pivots</dd></div>
+    <div><dt>Practice</dt><dd>Control totals, decision logs, documented repositories</dd></div>
+  </dl>
+
+  <h2>Contact</h2>
+  <nav class="contact" aria-label="Contact links">
+    <ul>
+      <li><a href="https://github.com/Ama-Amy">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/https://chiamaka-vanessa-ijezie-techieuj/">LinkedIn</a></li>
+      <li><a href="mailto:vanessaijezie@gmail.com">Email</a></li>
+    </ul>
+  </nav>
+</main>
+
+<footer>
+  <div class="wrap">Last updated December 2026</div>
+</footer>
+</body>
+</html>
